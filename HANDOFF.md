@@ -12,7 +12,7 @@ střílečka: Phaser 3 + TypeScript strict + Vite + Vitest + zod. Obsah a ovlád
 
 ## Poslední hotová věc: nový vzhled „temné fantasy“
 
-Podle 24 obrázků od uživatele (leží na Ploše ve složce `Crystal Crypt – itch.io`) je předělaná celá hra:
+Podle 24 obrázků od uživatele (leží v `~/Documents/projekty/crystal-crypt-itch/puvodni-verze`) je předělaná celá hra:
 
 - **Postavy:** Sister Maren (id `paladin`, jeptiška s kladivem), Kael (`necromancer`), Mage (`mage`),
   Ragnvald (`viking`), Akio the Ronin (`swordsman`, samuraj).
