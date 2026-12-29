@@ -1,0 +1,112 @@
+{
+  "rarityColors": {
+    "white": "#f2f2f2",
+    "green": "#5fd068",
+    "blue": "#4f9dff",
+    "purple": "#b36bff",
+    "orange": "#ff9b3d",
+    "red": "#ff4d4d"
+  },
+  "rarityNames": {
+    "white": "common",
+    "green": "uncommon",
+    "blue": "rare",
+    "purple": "epic",
+    "orange": "legendary",
+    "red": "mythic"
+  },
+  "rarityWeightsByWorld": [
+    {
+      "white": 45,
+      "green": 30,
+      "blue": 18,
+      "purple": 6,
+      "orange": 1,
+      "red": 0
+    },
+    {
+      "white": 35,
+      "green": 32,
+      "blue": 22,
+      "purple": 9,
+      "orange": 2,
+      "red": 0
+    },
+    {
+      "white": 25,
+      "green": 32,
+      "blue": 26,
+      "purple": 13,
+      "orange": 4,
+      "red": 0
+    }
+  ],
+  "enemyDrops": {
+    "coinChance": 0.6,
+    "hpOrbChance": 0.03
+  },
+  "pickups": {
+    "energyOrbAmount": 8,
+    "hpOrbAmount": 1,
+    "magnetRadiusTiles": 3,
+    "magnetAccel": 900,
+    "collectRadiusTiles": 0.7,
+    "interactRadiusTiles": 1.4
+  },
+  "clearChest": {
+    "weights": {
+      "energy": 40,
+      "coins": 35,
+      "potion": 15,
+      "weapon": 10,
+      "accessory": 8
+    },
+    "energyOrbs": [3, 6],
+    "coins": [4, 8],
+    "bonusEnergyOrbs": [3, 5]
+  },
+  "potions": [
+    {
+      "id": "potion_hp",
+      "name": "Health Potion",
+      "hp": 2,
+      "energy": 0,
+      "price": 15
+    },
+    {
+      "id": "potion_energy",
+      "name": "Energy Potion",
+      "hp": 0,
+      "energy": 80,
+      "price": 12
+    }
+  ],
+  "shop": {
+    "weaponSlots": 2,
+    "potionIds": ["potion_hp", "potion_energy"],
+    "rarityPrices": {
+      "white": 10,
+      "green": 18,
+      "blue": 28,
+      "purple": 45,
+      "orange": 70,
+      "red": 120
+    },
+    "worldMultiplier": [1, 1.5, 2],
+    "accessorySlots": 1
+  },
+  "bossChest": {
+    "rarityWeights": {
+      "white": 0,
+      "green": 10,
+      "blue": 35,
+      "purple": 35,
+      "orange": 15,
+      "red": 5
+    },
+    "energyOrbs": 10,
+    "coins": 20,
+    "mythicMinDepth": 10,
+    "accessories": 1
+  }
+}

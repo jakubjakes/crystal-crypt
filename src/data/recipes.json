@@ -1,0 +1,52 @@
+[
+  {
+    "id": "forge_revolver",
+    "weaponId": "copper_revolver",
+    "materials": {
+      "iron": 2,
+      "wood": 1,
+      "shard": 0
+    },
+    "gems": 60
+  },
+  {
+    "id": "forge_scattergun",
+    "weaponId": "shard_scattergun",
+    "materials": {
+      "iron": 3,
+      "wood": 2,
+      "shard": 1
+    },
+    "gems": 120
+  },
+  {
+    "id": "forge_ember",
+    "weaponId": "ember_staff",
+    "materials": {
+      "iron": 0,
+      "wood": 3,
+      "shard": 2
+    },
+    "gems": 150
+  },
+  {
+    "id": "forge_needle",
+    "weaponId": "needle_rifle",
+    "materials": {
+      "iron": 4,
+      "wood": 1,
+      "shard": 3
+    },
+    "gems": 250
+  },
+  {
+    "id": "forge_comet",
+    "weaponId": "comet_staff",
+    "materials": {
+      "iron": 2,
+      "wood": 4,
+      "shard": 5
+    },
+    "gems": 400
+  }
+]

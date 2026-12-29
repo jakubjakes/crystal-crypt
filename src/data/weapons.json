@@ -1,0 +1,1117 @@
+[
+  {
+    "id": "rusty_pistol",
+    "name": "Rusty Pistol",
+    "category": "pistol",
+    "rarity": "white",
+    "damage": 3,
+    "energyCost": 0,
+    "fireRate": 4,
+    "inaccuracy": 4,
+    "critChance": 0,
+    "projectile": {
+      "sprite": "bullet_player",
+      "speed": 16,
+      "count": 1,
+      "pierce": 0,
+      "bounce": 0,
+      "lifetime": 0.8
+    },
+    "knockback": 1,
+    "tags": [],
+    "weight": 25
+  },
+  {
+    "id": "copper_revolver",
+    "name": "Copper Revolver",
+    "category": "pistol",
+    "rarity": "green",
+    "damage": 5,
+    "energyCost": 1,
+    "fireRate": 3,
+    "inaccuracy": 3,
+    "critChance": 10,
+    "projectile": {
+      "sprite": "bullet_player",
+      "speed": 18,
+      "count": 1,
+      "pierce": 0,
+      "bounce": 0,
+      "lifetime": 0.8
+    },
+    "knockback": 1.5,
+    "tags": [],
+    "weight": 30
+  },
+  {
+    "id": "crystal_carbine",
+    "name": "Crystal Carbine",
+    "category": "smg",
+    "rarity": "green",
+    "damage": 2,
+    "energyCost": 1,
+    "fireRate": 8,
+    "inaccuracy": 10,
+    "critChance": 5,
+    "projectile": {
+      "sprite": "bullet_player",
+      "speed": 18,
+      "count": 1,
+      "pierce": 0,
+      "bounce": 0,
+      "lifetime": 0.7
+    },
+    "knockback": 0.5,
+    "tags": ["automatic"],
+    "weight": 30,
+    "element": {
+      "type": "ice",
+      "chance": 0.25
+    }
+  },
+  {
+    "id": "swarm_smg",
+    "name": "Swarm SMG",
+    "category": "smg",
+    "rarity": "blue",
+    "damage": 2,
+    "energyCost": 1,
+    "fireRate": 12,
+    "inaccuracy": 14,
+    "critChance": 5,
+    "projectile": {
+      "sprite": "pellet",
+      "speed": 20,
+      "count": 1,
+      "pierce": 0,
+      "bounce": 0,
+      "lifetime": 0.6
+    },
+    "knockback": 0.3,
+    "tags": ["automatic"],
+    "weight": 20
+  },
+  {
+    "id": "shard_scattergun",
+    "name": "Shard Scattergun",
+    "category": "shotgun",
+    "rarity": "blue",
+    "damage": 2,
+    "energyCost": 2,
+    "fireRate": 2,
+    "inaccuracy": 30,
+    "critChance": 0,
+    "projectile": {
+      "sprite": "pellet",
+      "speed": 15,
+      "count": 5,
+      "pierce": 0,
+      "bounce": 0,
+      "lifetime": 0.45
+    },
+    "knockback": 2,
+    "tags": ["spread"],
+    "weight": 20
+  },
+  {
+    "id": "thunder_shotgun",
+    "name": "Thunder Shotgun",
+    "category": "shotgun",
+    "rarity": "purple",
+    "damage": 3,
+    "energyCost": 3,
+    "fireRate": 1.6,
+    "inaccuracy": 36,
+    "critChance": 5,
+    "projectile": {
+      "sprite": "pellet",
+      "speed": 16,
+      "count": 7,
+      "pierce": 0,
+      "bounce": 0,
+      "lifetime": 0.5
+    },
+    "knockback": 3,
+    "tags": ["spread"],
+    "weight": 10,
+    "element": {
+      "type": "shock",
+      "chance": 0.3
+    }
+  },
+  {
+    "id": "needle_rifle",
+    "name": "Needle Rifle",
+    "category": "sniper",
+    "rarity": "purple",
+    "damage": 25,
+    "energyCost": 9,
+    "fireRate": 0.8,
+    "inaccuracy": 0,
+    "critChance": 50,
+    "projectile": {
+      "sprite": "needle",
+      "speed": 30,
+      "count": 1,
+      "pierce": 2,
+      "bounce": 0,
+      "lifetime": 0.9
+    },
+    "knockback": 2.5,
+    "tags": ["heavy"],
+    "weight": 8,
+    "element": {
+      "type": "poison",
+      "chance": 0.5
+    }
+  },
+  {
+    "id": "ember_staff",
+    "name": "Ember Staff",
+    "category": "staff",
+    "rarity": "blue",
+    "damage": 4,
+    "energyCost": 3,
+    "fireRate": 2.5,
+    "inaccuracy": 6,
+    "critChance": 10,
+    "projectile": {
+      "sprite": "orb_fire",
+      "speed": 10,
+      "count": 1,
+      "pierce": 0,
+      "bounce": 0,
+      "lifetime": 1.2
+    },
+    "knockback": 1.5,
+    "tags": ["magic", "elemental"],
+    "weight": 18,
+    "element": {
+      "type": "fire",
+      "chance": 0.5
+    }
+  },
+  {
+    "id": "frost_staff",
+    "name": "Frost Staff",
+    "category": "staff",
+    "rarity": "green",
+    "damage": 3,
+    "energyCost": 2,
+    "fireRate": 3,
+    "inaccuracy": 6,
+    "critChance": 5,
+    "projectile": {
+      "sprite": "orb_ice",
+      "speed": 11,
+      "count": 1,
+      "pierce": 0,
+      "bounce": 2,
+      "lifetime": 1.6
+    },
+    "knockback": 1,
+    "tags": ["magic", "elemental", "bouncy"],
+    "weight": 22,
+    "element": {
+      "type": "ice",
+      "chance": 0.6
+    }
+  },
+  {
+    "id": "comet_staff",
+    "name": "Comet Staff",
+    "category": "staff",
+    "rarity": "orange",
+    "damage": 6,
+    "energyCost": 4,
+    "fireRate": 2,
+    "inaccuracy": 20,
+    "critChance": 15,
+    "projectile": {
+      "sprite": "orb_fire",
+      "speed": 12,
+      "count": 3,
+      "pierce": 1,
+      "bounce": 0,
+      "lifetime": 1.2
+    },
+    "knockback": 2,
+    "tags": ["magic", "elemental"],
+    "weight": 5,
+    "element": {
+      "type": "fire",
+      "chance": 0.4
+    }
+  },
+  {
+    "id": "star_burner",
+    "name": "Star Burner",
+    "category": "staff",
+    "rarity": "red",
+    "damage": 7,
+    "energyCost": 5,
+    "fireRate": 2.5,
+    "inaccuracy": 24,
+    "critChance": 20,
+    "projectile": {
+      "sprite": "orb_fire",
+      "speed": 13,
+      "count": 5,
+      "pierce": 1,
+      "bounce": 0,
+      "lifetime": 1.1
+    },
+    "knockback": 2,
+    "tags": ["magic", "elemental", "legendary"],
+    "weight": 5,
+    "element": {
+      "type": "fire",
+      "chance": 0.4
+    }
+  },
+  {
+    "id": "rusty_sword",
+    "name": "Rusty Sword",
+    "category": "melee",
+    "rarity": "white",
+    "damage": 5,
+    "energyCost": 0,
+    "fireRate": 2.5,
+    "inaccuracy": 0,
+    "critChance": 5,
+    "melee": {
+      "rangeTiles": 1.7,
+      "arcDeg": 120
+    },
+    "knockback": 2.5,
+    "tags": ["starter", "blade"],
+    "weight": 0
+  },
+  {
+    "id": "war_axe",
+    "name": "War Axe",
+    "category": "melee",
+    "rarity": "green",
+    "damage": 9,
+    "energyCost": 0,
+    "fireRate": 1.4,
+    "inaccuracy": 0,
+    "critChance": 5,
+    "melee": {
+      "rangeTiles": 1.9,
+      "arcDeg": 150
+    },
+    "knockback": 4,
+    "tags": ["blade", "heavy"],
+    "weight": 20
+  },
+  {
+    "id": "crystal_blade",
+    "name": "Crystal Blade",
+    "category": "melee",
+    "rarity": "purple",
+    "damage": 7,
+    "energyCost": 1,
+    "fireRate": 3,
+    "inaccuracy": 0,
+    "critChance": 20,
+    "melee": {
+      "rangeTiles": 2.0,
+      "arcDeg": 110
+    },
+    "knockback": 2,
+    "tags": ["blade"],
+    "weight": 10,
+    "element": {
+      "type": "ice",
+      "chance": 0.35
+    }
+  },
+  {
+    "id": "apprentice_staff",
+    "name": "Apprentice Staff",
+    "category": "staff",
+    "rarity": "white",
+    "damage": 1,
+    "energyCost": 0,
+    "fireRate": 2.5,
+    "inaccuracy": 4,
+    "critChance": 5,
+    "projectile": {
+      "sprite": "orb_arcane",
+      "speed": 10,
+      "count": 1,
+      "pierce": 0,
+      "bounce": 0,
+      "lifetime": 1.0
+    },
+    "explosion": {
+      "radiusTiles": 1.4,
+      "damage": 2
+    },
+    "knockback": 0.5,
+    "tags": ["starter", "magic", "aoe"],
+    "weight": 0
+  },
+  {
+    "id": "storm_rod",
+    "name": "Storm Rod",
+    "category": "staff",
+    "rarity": "blue",
+    "damage": 2,
+    "energyCost": 2,
+    "fireRate": 2,
+    "inaccuracy": 4,
+    "critChance": 5,
+    "projectile": {
+      "sprite": "orb_arcane",
+      "speed": 13,
+      "count": 1,
+      "pierce": 0,
+      "bounce": 0,
+      "lifetime": 1.0
+    },
+    "chain": {
+      "jumps": 3,
+      "rangeTiles": 3.5,
+      "damage": 3
+    },
+    "knockback": 0.5,
+    "tags": ["magic", "aoe"],
+    "weight": 15,
+    "element": {
+      "type": "shock",
+      "chance": 0.5
+    }
+  },
+  {
+    "id": "meteor_staff",
+    "name": "Staff of Falling Stars",
+    "category": "staff",
+    "rarity": "purple",
+    "damage": 2,
+    "energyCost": 4,
+    "fireRate": 1.5,
+    "inaccuracy": 6,
+    "critChance": 10,
+    "projectile": {
+      "sprite": "orb_fire",
+      "speed": 9,
+      "count": 1,
+      "pierce": 0,
+      "bounce": 0,
+      "lifetime": 1.2
+    },
+    "explosion": {
+      "radiusTiles": 2.4,
+      "damage": 6
+    },
+    "knockback": 2,
+    "tags": ["magic", "aoe"],
+    "weight": 8
+  },
+  {
+    "id": "holy_blade",
+    "name": "Consecrated Blade",
+    "category": "melee",
+    "rarity": "white",
+    "damage": 5,
+    "energyCost": 0,
+    "fireRate": 2.4,
+    "inaccuracy": 0,
+    "critChance": 5,
+    "melee": {
+      "rangeTiles": 1.8,
+      "arcDeg": 120
+    },
+    "knockback": 2.5,
+    "tags": ["blade", "holy"],
+    "weight": 25
+  },
+  {
+    "id": "shadow_staff",
+    "name": "Staff of Shadows",
+    "category": "staff",
+    "rarity": "white",
+    "damage": 3,
+    "energyCost": 0,
+    "fireRate": 3,
+    "inaccuracy": 4,
+    "critChance": 5,
+    "projectile": {
+      "sprite": "orb_shadow",
+      "speed": 11,
+      "count": 1,
+      "pierce": 1,
+      "bounce": 0,
+      "lifetime": 1.0
+    },
+    "knockback": 0.5,
+    "tags": ["starter", "magic"],
+    "weight": 0,
+    "element": {
+      "type": "poison",
+      "chance": 0.3
+    }
+  },
+  {
+    "id": "bearded_axe",
+    "name": "Bearded Axe",
+    "category": "melee",
+    "rarity": "white",
+    "damage": 8,
+    "energyCost": 0,
+    "fireRate": 1.5,
+    "inaccuracy": 0,
+    "critChance": 5,
+    "melee": {
+      "rangeTiles": 1.9,
+      "arcDeg": 140
+    },
+    "knockback": 4,
+    "tags": ["starter", "blade", "heavy"],
+    "weight": 0
+  },
+  {
+    "id": "tome_embers",
+    "name": "Tome of Ember Rings",
+    "category": "tome",
+    "rarity": "blue",
+    "damage": 3,
+    "energyCost": 3,
+    "fireRate": 0.45,
+    "inaccuracy": 0,
+    "critChance": 5,
+    "projectile": {
+      "sprite": "orb_ember",
+      "speed": 1,
+      "count": 1,
+      "pierce": 99,
+      "bounce": 0,
+      "lifetime": 3.0
+    },
+    "orbit": {
+      "count": 3,
+      "radiusTiles": 1.6,
+      "duration": 3.0,
+      "angularSpeed": 4.5
+    },
+    "knockback": 1,
+    "tags": ["magic", "orbit"],
+    "weight": 14,
+    "element": {
+      "type": "fire",
+      "chance": 0.5
+    }
+  },
+  {
+    "id": "tome_thunder",
+    "name": "Tome of Thunder",
+    "category": "tome",
+    "rarity": "green",
+    "damage": 3,
+    "energyCost": 2,
+    "fireRate": 2.2,
+    "inaccuracy": 5,
+    "critChance": 5,
+    "projectile": {
+      "sprite": "orb_arcane",
+      "speed": 12,
+      "count": 1,
+      "pierce": 0,
+      "bounce": 0,
+      "lifetime": 1.0
+    },
+    "chain": {
+      "jumps": 4,
+      "rangeTiles": 3.5,
+      "damage": 3
+    },
+    "knockback": 0.5,
+    "tags": ["magic", "aoe"],
+    "weight": 18,
+    "element": {
+      "type": "shock",
+      "chance": 0.4
+    }
+  },
+  {
+    "id": "tome_bones",
+    "name": "Tome of Bones",
+    "category": "tome",
+    "rarity": "green",
+    "damage": 4,
+    "energyCost": 2,
+    "fireRate": 2.0,
+    "inaccuracy": 10,
+    "critChance": 5,
+    "projectile": {
+      "sprite": "skull",
+      "speed": 9,
+      "count": 2,
+      "pierce": 0,
+      "bounce": 0,
+      "lifetime": 2.2
+    },
+    "homing": 5,
+    "knockback": 1,
+    "tags": ["magic"],
+    "weight": 18,
+    "element": {
+      "type": "poison",
+      "chance": 0.4
+    }
+  },
+  {
+    "id": "tome_void",
+    "name": "Void Codex",
+    "category": "tome",
+    "rarity": "orange",
+    "damage": 1,
+    "energyCost": 6,
+    "fireRate": 0.5,
+    "inaccuracy": 0,
+    "critChance": 0,
+    "projectile": {
+      "sprite": "orb_void",
+      "speed": 3.5,
+      "count": 1,
+      "pierce": 99,
+      "bounce": 0,
+      "lifetime": 2.4
+    },
+    "aura": {
+      "radiusTiles": 2.6,
+      "damage": 2,
+      "interval": 0.25,
+      "pull": 95
+    },
+    "knockback": 0,
+    "tags": ["magic", "aoe"],
+    "weight": 4
+  },
+  {
+    "id": "wand_spark",
+    "name": "Spark Wand",
+    "category": "wand",
+    "rarity": "white",
+    "damage": 2,
+    "energyCost": 1,
+    "fireRate": 6,
+    "inaccuracy": 5,
+    "critChance": 5,
+    "projectile": {
+      "sprite": "bolt_wand",
+      "speed": 15,
+      "count": 1,
+      "pierce": 0,
+      "bounce": 1,
+      "lifetime": 0.9
+    },
+    "knockback": 0.3,
+    "tags": ["magic"],
+    "weight": 25,
+    "element": {
+      "type": "shock",
+      "chance": 0.2
+    }
+  },
+  {
+    "id": "wand_seeker",
+    "name": "Seeker Wand",
+    "category": "wand",
+    "rarity": "green",
+    "damage": 3,
+    "energyCost": 1,
+    "fireRate": 4,
+    "inaccuracy": 8,
+    "critChance": 5,
+    "projectile": {
+      "sprite": "bolt_wand",
+      "speed": 12,
+      "count": 1,
+      "pierce": 0,
+      "bounce": 0,
+      "lifetime": 1.6
+    },
+    "homing": 6,
+    "knockback": 0.5,
+    "tags": ["magic"],
+    "weight": 20
+  },
+  {
+    "id": "wand_prism",
+    "name": "Prism Wand",
+    "category": "wand",
+    "rarity": "blue",
+    "damage": 2,
+    "energyCost": 2,
+    "fireRate": 3,
+    "inaccuracy": 18,
+    "critChance": 5,
+    "projectile": {
+      "sprite": "bolt_prism",
+      "speed": 14,
+      "count": 3,
+      "pierce": 0,
+      "bounce": 2,
+      "lifetime": 1.0
+    },
+    "knockback": 0.3,
+    "tags": ["magic"],
+    "weight": 15
+  },
+  {
+    "id": "wand_hex",
+    "name": "Hex Wand",
+    "category": "wand",
+    "rarity": "purple",
+    "damage": 3,
+    "energyCost": 2,
+    "fireRate": 3,
+    "inaccuracy": 4,
+    "critChance": 8,
+    "projectile": {
+      "sprite": "orb_arcane",
+      "speed": 13,
+      "count": 1,
+      "pierce": 0,
+      "bounce": 0,
+      "lifetime": 1.0
+    },
+    "chain": {
+      "jumps": 5,
+      "rangeTiles": 3.5,
+      "damage": 3
+    },
+    "knockback": 0.5,
+    "tags": ["magic", "aoe"],
+    "weight": 8,
+    "element": {
+      "type": "poison",
+      "chance": 0.4
+    }
+  },
+  {
+    "id": "dagger_rusty",
+    "name": "Rusty Dagger",
+    "category": "dagger",
+    "rarity": "white",
+    "damage": 3,
+    "energyCost": 0,
+    "fireRate": 6,
+    "inaccuracy": 0,
+    "critChance": 20,
+    "melee": {
+      "rangeTiles": 1.2,
+      "arcDeg": 70
+    },
+    "knockback": 1,
+    "tags": ["blade"],
+    "weight": 25
+  },
+  {
+    "id": "dagger_shadow",
+    "name": "Shadow Dagger",
+    "category": "dagger",
+    "rarity": "blue",
+    "damage": 4,
+    "energyCost": 0,
+    "fireRate": 7,
+    "inaccuracy": 0,
+    "critChance": 35,
+    "melee": {
+      "rangeTiles": 1.3,
+      "arcDeg": 80
+    },
+    "knockback": 1,
+    "tags": ["blade"],
+    "weight": 14,
+    "element": {
+      "type": "poison",
+      "chance": 0.5
+    }
+  },
+  {
+    "id": "throwing_knives",
+    "name": "Throwing Knives",
+    "category": "thrown",
+    "rarity": "green",
+    "damage": 3,
+    "energyCost": 1,
+    "fireRate": 3,
+    "inaccuracy": 12,
+    "critChance": 20,
+    "projectile": {
+      "sprite": "knife",
+      "speed": 18,
+      "count": 3,
+      "pierce": 1,
+      "bounce": 0,
+      "lifetime": 0.7
+    },
+    "knockback": 0.5,
+    "tags": [],
+    "weight": 20,
+    "element": {
+      "type": "poison",
+      "chance": 0.25
+    }
+  },
+  {
+    "id": "greatsword_iron",
+    "name": "Iron Greatsword",
+    "category": "greatsword",
+    "rarity": "green",
+    "damage": 12,
+    "energyCost": 0,
+    "fireRate": 0.9,
+    "inaccuracy": 0,
+    "critChance": 5,
+    "melee": {
+      "rangeTiles": 2.6,
+      "arcDeg": 200,
+      "windup": 0.25
+    },
+    "knockback": 5,
+    "tags": ["blade", "heavy"],
+    "weight": 18
+  },
+  {
+    "id": "greatsword_dawn",
+    "name": "Dawnbreaker",
+    "category": "greatsword",
+    "rarity": "purple",
+    "damage": 16,
+    "energyCost": 1,
+    "fireRate": 0.8,
+    "inaccuracy": 0,
+    "critChance": 8,
+    "melee": {
+      "rangeTiles": 2.8,
+      "arcDeg": 220,
+      "windup": 0.3,
+      "wave": {
+        "speed": 12,
+        "damage": 10,
+        "lifetime": 0.6
+      }
+    },
+    "knockback": 5,
+    "tags": ["blade", "heavy"],
+    "weight": 8
+  },
+  {
+    "id": "mace_iron",
+    "name": "Iron Mace",
+    "category": "blunt",
+    "rarity": "white",
+    "damage": 7,
+    "energyCost": 0,
+    "fireRate": 1.6,
+    "inaccuracy": 0,
+    "critChance": 5,
+    "melee": {
+      "rangeTiles": 1.6,
+      "arcDeg": 110,
+      "slam": {
+        "radiusTiles": 1.4,
+        "damage": 4,
+        "stun": 0.4
+      }
+    },
+    "knockback": 4,
+    "tags": ["heavy"],
+    "weight": 25
+  },
+  {
+    "id": "warhammer",
+    "name": "Warhammer",
+    "category": "blunt",
+    "rarity": "blue",
+    "damage": 10,
+    "energyCost": 0,
+    "fireRate": 1.0,
+    "inaccuracy": 0,
+    "critChance": 5,
+    "melee": {
+      "rangeTiles": 1.9,
+      "arcDeg": 130,
+      "windup": 0.2,
+      "slam": {
+        "radiusTiles": 2.2,
+        "damage": 8,
+        "stun": 0.8
+      }
+    },
+    "knockback": 6,
+    "tags": ["heavy"],
+    "weight": 14
+  },
+  {
+    "id": "stormhammer",
+    "name": "Stormhammer",
+    "category": "blunt",
+    "rarity": "orange",
+    "damage": 12,
+    "energyCost": 1,
+    "fireRate": 1.1,
+    "inaccuracy": 0,
+    "critChance": 10,
+    "melee": {
+      "rangeTiles": 2.0,
+      "arcDeg": 140,
+      "windup": 0.2,
+      "slam": {
+        "radiusTiles": 2.6,
+        "damage": 10,
+        "stun": 1.0
+      }
+    },
+    "chain": {
+      "jumps": 3,
+      "rangeTiles": 3.5,
+      "damage": 4
+    },
+    "knockback": 6,
+    "tags": ["heavy", "aoe"],
+    "weight": 4,
+    "element": {
+      "type": "shock",
+      "chance": 0.5
+    }
+  },
+  {
+    "id": "chakram",
+    "name": "Chakram",
+    "category": "special",
+    "rarity": "blue",
+    "damage": 5,
+    "energyCost": 1,
+    "fireRate": 1.6,
+    "inaccuracy": 0,
+    "critChance": 10,
+    "sprite": "gun_chakram",
+    "projectile": {
+      "sprite": "chakram",
+      "speed": 13,
+      "count": 1,
+      "pierce": 99,
+      "bounce": 0,
+      "lifetime": 3.0
+    },
+    "boomerangTiles": 6,
+    "knockback": 2,
+    "tags": ["blade"],
+    "weight": 14
+  },
+  {
+    "id": "orb_launcher",
+    "name": "Storm Orb Launcher",
+    "category": "special",
+    "rarity": "purple",
+    "damage": 2,
+    "energyCost": 3,
+    "fireRate": 0.8,
+    "inaccuracy": 0,
+    "critChance": 0,
+    "sprite": "gun_orb_launcher",
+    "projectile": {
+      "sprite": "orb_storm",
+      "speed": 4.5,
+      "count": 1,
+      "pierce": 99,
+      "bounce": 0,
+      "lifetime": 2.2
+    },
+    "zap": {
+      "rangeTiles": 3.5,
+      "damage": 3,
+      "interval": 0.3
+    },
+    "knockback": 0.5,
+    "tags": ["aoe"],
+    "weight": 8,
+    "element": {
+      "type": "shock",
+      "chance": 0.5
+    }
+  },
+  {
+    "id": "flamethrower",
+    "name": "Flamethrower",
+    "category": "special",
+    "rarity": "blue",
+    "damage": 1,
+    "energyCost": 1,
+    "fireRate": 10,
+    "inaccuracy": 14,
+    "critChance": 0,
+    "sprite": "gun_flamethrower",
+    "projectile": {
+      "sprite": "flame",
+      "speed": 10,
+      "count": 3,
+      "pierce": 2,
+      "bounce": 0,
+      "lifetime": 0.35
+    },
+    "knockback": 0.2,
+    "tags": [],
+    "weight": 12,
+    "element": {
+      "type": "fire",
+      "chance": 0.3
+    }
+  },
+  {
+    "id": "myth_starfall",
+    "name": "Starfall",
+    "category": "tome",
+    "rarity": "red",
+    "damage": 6,
+    "energyCost": 4,
+    "fireRate": 0.4,
+    "inaccuracy": 0,
+    "critChance": 15,
+    "projectile": {
+      "sprite": "star_orb",
+      "speed": 1,
+      "count": 1,
+      "pierce": 99,
+      "bounce": 0,
+      "lifetime": 4.0
+    },
+    "orbit": {
+      "count": 6,
+      "radiusTiles": 2.2,
+      "duration": 4.0,
+      "angularSpeed": 5
+    },
+    "knockback": 2,
+    "tags": ["magic", "orbit", "mythic"],
+    "weight": 3,
+    "element": {
+      "type": "fire",
+      "chance": 0.5
+    }
+  },
+  {
+    "id": "myth_soulreaper",
+    "name": "Soulreaper",
+    "category": "greatsword",
+    "rarity": "red",
+    "damage": 22,
+    "energyCost": 1,
+    "fireRate": 0.85,
+    "inaccuracy": 0,
+    "critChance": 15,
+    "melee": {
+      "rangeTiles": 3.0,
+      "arcDeg": 260,
+      "windup": 0.25,
+      "wave": {
+        "speed": 14,
+        "damage": 14,
+        "lifetime": 0.7
+      }
+    },
+    "knockback": 6,
+    "tags": ["blade", "heavy", "mythic"],
+    "weight": 3,
+    "element": {
+      "type": "ice",
+      "chance": 0.4
+    }
+  },
+  {
+    "id": "myth_worldbreaker",
+    "name": "Worldbreaker",
+    "category": "blunt",
+    "rarity": "red",
+    "damage": 16,
+    "energyCost": 0,
+    "fireRate": 1.0,
+    "inaccuracy": 0,
+    "critChance": 10,
+    "melee": {
+      "rangeTiles": 2.2,
+      "arcDeg": 150,
+      "windup": 0.2,
+      "slam": {
+        "radiusTiles": 3.0,
+        "damage": 14,
+        "stun": 1.2
+      }
+    },
+    "knockback": 8,
+    "tags": ["heavy", "mythic"],
+    "weight": 3,
+    "element": {
+      "type": "fire",
+      "chance": 0.5
+    }
+  },
+  {
+    "id": "myth_void_eye",
+    "name": "Eye of the Void",
+    "category": "special",
+    "rarity": "red",
+    "damage": 2,
+    "energyCost": 5,
+    "fireRate": 0.6,
+    "inaccuracy": 0,
+    "critChance": 0,
+    "sprite": "gun_void_eye",
+    "projectile": {
+      "sprite": "orb_void",
+      "speed": 3.5,
+      "count": 1,
+      "pierce": 99,
+      "bounce": 0,
+      "lifetime": 3.0
+    },
+    "aura": {
+      "radiusTiles": 3.5,
+      "damage": 4,
+      "interval": 0.2,
+      "pull": 140
+    },
+    "zap": {
+      "rangeTiles": 4,
+      "damage": 4,
+      "interval": 0.35
+    },
+    "knockback": 0,
+    "tags": ["aoe", "mythic"],
+    "weight": 3,
+    "element": {
+      "type": "shock",
+      "chance": 0.3
+    }
+  },
+  {
+    "id": "holy_hammer",
+    "name": "Hammer of Dawn",
+    "category": "blunt",
+    "sprite": "gun_holy_hammer",
+    "rarity": "white",
+    "damage": 6,
+    "energyCost": 0,
+    "fireRate": 1.5,
+    "inaccuracy": 0,
+    "critChance": 5,
+    "melee": {
+      "rangeTiles": 1.8,
+      "arcDeg": 130,
+      "slam": {
+        "radiusTiles": 1.5,
+        "damage": 4,
+        "stun": 0.35
+      }
+    },
+    "knockback": 4,
+    "tags": ["starter", "heavy", "holy"],
+    "weight": 0
+  }
+]

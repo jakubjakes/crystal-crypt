@@ -1,0 +1,298 @@
+[
+  {
+    "id": "ring_vitality",
+    "name": "Ring of Vitality",
+    "description": "+1 max health.",
+    "slot": "ring",
+    "rarity": "white",
+    "modifiers": [
+      {
+        "stat": "hp",
+        "op": "add",
+        "value": 1
+      }
+    ],
+    "weight": 30
+  },
+  {
+    "id": "ring_haste",
+    "name": "Ring of Haste",
+    "description": "+10 % movement speed.",
+    "slot": "ring",
+    "rarity": "white",
+    "modifiers": [
+      {
+        "stat": "speed",
+        "op": "mul",
+        "value": 1.1
+      }
+    ],
+    "weight": 30
+  },
+  {
+    "id": "ring_focus",
+    "name": "Ring of Focus",
+    "description": "+8 % crit chance.",
+    "slot": "ring",
+    "rarity": "green",
+    "modifiers": [
+      {
+        "stat": "crit",
+        "op": "add",
+        "value": 8
+      }
+    ],
+    "weight": 25
+  },
+  {
+    "id": "ring_might",
+    "name": "Ring of Might",
+    "description": "Every attack deals +1 damage.",
+    "slot": "ring",
+    "rarity": "blue",
+    "modifiers": [
+      {
+        "stat": "damageBonus",
+        "op": "add",
+        "value": 1
+      }
+    ],
+    "weight": 18
+  },
+  {
+    "id": "ring_arcana",
+    "name": "Ring of Arcana",
+    "description": "+30 max mana and +15 % area damage.",
+    "slot": "ring",
+    "rarity": "blue",
+    "modifiers": [
+      {
+        "stat": "energy",
+        "op": "add",
+        "value": 30
+      },
+      {
+        "stat": "aoeDamageMul",
+        "op": "mul",
+        "value": 1.15
+      }
+    ],
+    "weight": 18
+  },
+  {
+    "id": "ring_thorns",
+    "name": "Ring of Thorns",
+    "description": "+1 shield. When you get hit, thorns damage the enemies around you.",
+    "slot": "ring",
+    "rarity": "purple",
+    "modifiers": [
+      {
+        "stat": "shield",
+        "op": "add",
+        "value": 1
+      }
+    ],
+    "weight": 10,
+    "effect": "thorns"
+  },
+  {
+    "id": "ring_bloodstone",
+    "name": "Bloodstone Ring",
+    "description": "Melee weapons deal +20 % damage and every kill has an 8 % chance to heal 1 health.",
+    "slot": "ring",
+    "rarity": "orange",
+    "modifiers": [
+      {
+        "stat": "meleeDamageMul",
+        "op": "mul",
+        "value": 1.2
+      }
+    ],
+    "weight": 5,
+    "effect": "vampire"
+  },
+  {
+    "id": "ring_eclipse",
+    "name": "Ring of the Eclipse",
+    "description": "Mythic: +2 damage, +15 % crit chance and 15 % faster attacks.",
+    "slot": "ring",
+    "rarity": "red",
+    "modifiers": [
+      {
+        "stat": "damageBonus",
+        "op": "add",
+        "value": 2
+      },
+      {
+        "stat": "crit",
+        "op": "add",
+        "value": 15
+      },
+      {
+        "stat": "fireRate",
+        "op": "mul",
+        "value": 1.15
+      }
+    ],
+    "weight": 3
+  },
+  {
+    "id": "amulet_guardian",
+    "name": "Guardian Amulet",
+    "description": "+1 max shield.",
+    "slot": "amulet",
+    "rarity": "white",
+    "modifiers": [
+      {
+        "stat": "shield",
+        "op": "add",
+        "value": 1
+      }
+    ],
+    "weight": 30
+  },
+  {
+    "id": "amulet_mana",
+    "name": "Mana Amulet",
+    "description": "+20 max mana and every kill restores 1 mana.",
+    "slot": "amulet",
+    "rarity": "green",
+    "modifiers": [
+      {
+        "stat": "energy",
+        "op": "add",
+        "value": 20
+      },
+      {
+        "stat": "manaOnKill",
+        "op": "add",
+        "value": 1
+      }
+    ],
+    "weight": 25
+  },
+  {
+    "id": "amulet_hourglass",
+    "name": "Hourglass Amulet",
+    "description": "Skills recharge 15 % faster.",
+    "slot": "amulet",
+    "rarity": "blue",
+    "modifiers": [
+      {
+        "stat": "skillCooldown",
+        "op": "mul",
+        "value": 0.85
+      }
+    ],
+    "weight": 18
+  },
+  {
+    "id": "amulet_fury",
+    "name": "Amulet of Fury",
+    "description": "15 % faster attacks and +1 damage.",
+    "slot": "amulet",
+    "rarity": "purple",
+    "modifiers": [
+      {
+        "stat": "fireRate",
+        "op": "mul",
+        "value": 1.15
+      },
+      {
+        "stat": "damageBonus",
+        "op": "add",
+        "value": 1
+      }
+    ],
+    "weight": 10
+  },
+  {
+    "id": "amulet_phoenix",
+    "name": "Phoenix Amulet",
+    "description": "When you die, it revives you once with half your health (then it burns away).",
+    "slot": "amulet",
+    "rarity": "orange",
+    "modifiers": [],
+    "weight": 5,
+    "effect": "phoenix"
+  },
+  {
+    "id": "amulet_dragonheart",
+    "name": "Dragon Heart",
+    "description": "Mythic: +2 max health, +2 damage and thorns that hurt anyone who hits you.",
+    "slot": "amulet",
+    "rarity": "red",
+    "modifiers": [
+      {
+        "stat": "hp",
+        "op": "add",
+        "value": 2
+      },
+      {
+        "stat": "damageBonus",
+        "op": "add",
+        "value": 2
+      }
+    ],
+    "weight": 3,
+    "effect": "thorns"
+  },
+  {
+    "id": "ring_ember",
+    "name": "Ember Ring",
+    "description": "Each of your hits has a 15 % chance to set enemies on fire. Counts toward the fire synergy.",
+    "slot": "ring",
+    "rarity": "green",
+    "modifiers": [],
+    "weight": 18,
+    "element": {
+      "type": "fire",
+      "chance": 0.15
+    }
+  },
+  {
+    "id": "ring_venom",
+    "name": "Venom Ring",
+    "description": "Each of your hits has a 20 % chance to poison enemies. Counts toward the poison synergy.",
+    "slot": "ring",
+    "rarity": "green",
+    "modifiers": [],
+    "weight": 18,
+    "element": {
+      "type": "poison",
+      "chance": 0.2
+    }
+  },
+  {
+    "id": "amulet_frost",
+    "name": "Frost Amulet",
+    "description": "+1 shield. Each of your hits has a 20 % chance to chill enemies. Counts toward the frost synergy.",
+    "slot": "amulet",
+    "rarity": "blue",
+    "modifiers": [
+      {
+        "stat": "shield",
+        "op": "add",
+        "value": 1
+      }
+    ],
+    "weight": 14,
+    "element": {
+      "type": "ice",
+      "chance": 0.2
+    }
+  },
+  {
+    "id": "ring_storm",
+    "name": "Storm Ring",
+    "description": "Each of your hits has a 15 % chance to release a spark. Counts toward the shock synergy.",
+    "slot": "ring",
+    "rarity": "blue",
+    "modifiers": [],
+    "weight": 14,
+    "element": {
+      "type": "shock",
+      "chance": 0.15
+    }
+  }
+]

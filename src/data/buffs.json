@@ -1,0 +1,694 @@
+[
+  {
+    "id": "vital_core",
+    "name": "Heartforge",
+    "category": "stat",
+    "rarity": "common",
+    "description": "+2 max health (and you heal 2 right away).",
+    "modifiers": [
+      {
+        "stat": "hp",
+        "op": "add",
+        "value": 2
+      }
+    ],
+    "onPick": {
+      "heal": 2
+    },
+    "synergy": "Every hero, especially fragile ones.",
+    "stackable": true
+  },
+  {
+    "id": "deep_reserves",
+    "name": "Deep Wellspring",
+    "category": "stat",
+    "rarity": "common",
+    "description": "+20 max energy.",
+    "modifiers": [
+      {
+        "stat": "energy",
+        "op": "add",
+        "value": 20
+      }
+    ],
+    "onPick": {
+      "energy": 20
+    },
+    "synergy": "Expensive weapons: rifles, staffs, shotguns.",
+    "stackable": true
+  },
+  {
+    "id": "quick_mind",
+    "name": "Quickened Mind",
+    "category": "stat",
+    "rarity": "rare",
+    "description": "Skill cooldowns are 20 % shorter.",
+    "modifiers": [
+      {
+        "stat": "skillCooldown",
+        "op": "mul",
+        "value": 0.8
+      }
+    ],
+    "synergy": "Statues (triggered by skills).",
+    "stackable": true
+  },
+  {
+    "id": "keen_eye",
+    "name": "Hawk Eye",
+    "category": "stat",
+    "rarity": "common",
+    "description": "+10 % crit chance and 30 % less spread.",
+    "modifiers": [
+      {
+        "stat": "crit",
+        "op": "add",
+        "value": 10
+      },
+      {
+        "stat": "accuracy",
+        "op": "mul",
+        "value": 0.7
+      }
+    ],
+    "synergy": "SMGs and shotguns (wide spread), Piercing Fate.",
+    "stackable": true
+  },
+  {
+    "id": "swift_boots",
+    "name": "Wind Walker",
+    "category": "stat",
+    "rarity": "common",
+    "description": "+15 % movement speed.",
+    "modifiers": [
+      {
+        "stat": "speed",
+        "op": "mul",
+        "value": 1.15
+      }
+    ],
+    "synergy": "Dodging spirals and kamikaze explosions.",
+    "stackable": true
+  },
+  {
+    "id": "scatter_plus",
+    "name": "Buckshot Storm",
+    "category": "weapon",
+    "rarity": "rare",
+    "description": "Shotguns fire 2 more pellets.",
+    "modifiers": [
+      {
+        "stat": "extraPellets",
+        "op": "add",
+        "value": 2
+      }
+    ],
+    "synergy": "Shotguns."
+  },
+  {
+    "id": "ricochet",
+    "name": "Ricochet",
+    "category": "weapon",
+    "rarity": "rare",
+    "description": "All your shots bounce off a wall once (turret shots too).",
+    "modifiers": [
+      {
+        "stat": "bounceBonus",
+        "op": "add",
+        "value": 1
+      }
+    ],
+    "synergy": "SMGs, rooms with pillars."
+  },
+  {
+    "id": "piercing_crits",
+    "name": "Piercing Fate",
+    "category": "weapon",
+    "rarity": "rare",
+    "description": "Critical shots pierce one extra enemy.",
+    "modifiers": [
+      {
+        "stat": "critPierce",
+        "op": "add",
+        "value": 1
+      }
+    ],
+    "synergy": "Hawk Eye, rifles."
+  },
+  {
+    "id": "quick_trigger",
+    "name": "Hair Trigger",
+    "category": "weapon",
+    "rarity": "common",
+    "description": "Weapons fire 20 % faster.",
+    "modifiers": [
+      {
+        "stat": "fireRate",
+        "op": "mul",
+        "value": 1.2
+      }
+    ],
+    "synergy": "Cheap weapons (pistols); watch your energy with expensive ones.",
+    "stackable": true
+  },
+  {
+    "id": "heavy_rounds",
+    "name": "Heavy Hitter",
+    "category": "weapon",
+    "rarity": "epic",
+    "description": "Each of your shots deals +1 damage.",
+    "modifiers": [
+      {
+        "stat": "damageBonus",
+        "op": "add",
+        "value": 1
+      }
+    ],
+    "synergy": "Rapid-fire weapons and shotguns (many weak shots).",
+    "stackable": true
+  },
+  {
+    "id": "steady_shield",
+    "name": "Unbreakable",
+    "category": "defense",
+    "rarity": "rare",
+    "description": "A hit that breaks your shield no longer takes health.",
+    "modifiers": [
+      {
+        "stat": "steadyShield",
+        "op": "add",
+        "value": 1
+      }
+    ],
+    "excludeForCharacters": ["paladin"],
+    "synergy": "Big shields, Second Skin."
+  },
+  {
+    "id": "fast_recovery",
+    "name": "Second Skin",
+    "category": "defense",
+    "rarity": "common",
+    "description": "Your shield starts recharging 2.5 s after a hit (instead of 4 s).",
+    "modifiers": [
+      {
+        "stat": "shieldRegenDelay",
+        "op": "add",
+        "value": -1.5
+      }
+    ],
+    "synergy": "Unbreakable, Statue of the Spring."
+  },
+  {
+    "id": "mana_harvest",
+    "name": "Mana Harvest",
+    "category": "economy",
+    "rarity": "common",
+    "description": "Enemies have an extra 30 % chance to drop an energy orb.",
+    "triggers": [
+      {
+        "event": "enemy:killed",
+        "chance": 0.3,
+        "action": "spawnPickup",
+        "params": {
+          "type": "energy",
+          "amount": 8
+        }
+      }
+    ],
+    "synergy": "Expensive weapons (staffs, rifles)."
+  },
+  {
+    "id": "lucky_coins",
+    "name": "Gilded Touch",
+    "category": "economy",
+    "rarity": "common",
+    "description": "Enemies have an extra 50 % chance to drop 2 coins.",
+    "triggers": [
+      {
+        "event": "enemy:killed",
+        "chance": 0.5,
+        "action": "spawnPickup",
+        "params": {
+          "type": "coin",
+          "amount": 2
+        }
+      }
+    ],
+    "synergy": "The shop and statues, Merchant's Favor."
+  },
+  {
+    "id": "bargain",
+    "name": "Merchant's Favor",
+    "category": "economy",
+    "rarity": "common",
+    "description": "Shop items are 25 % cheaper.",
+    "modifiers": [
+      {
+        "stat": "shopPrice",
+        "op": "mul",
+        "value": 0.75
+      }
+    ],
+    "synergy": "Gilded Touch."
+  },
+  {
+    "id": "second_wind",
+    "name": "Second Wind",
+    "category": "sustain",
+    "rarity": "epic",
+    "description": "When your shield breaks, it instantly refills to 50 % (at most once per 20 s).",
+    "triggers": [
+      {
+        "event": "shield:broken",
+        "chance": 1,
+        "cooldown": 20,
+        "action": "restoreShield",
+        "params": {
+          "fraction": 0.5
+        }
+      }
+    ],
+    "synergy": "Paladin and Ragnvald (big shields), Unbreakable."
+  },
+  {
+    "id": "level_recharge",
+    "name": "Fresh Start",
+    "category": "sustain",
+    "rarity": "common",
+    "description": "Entering the next level refills 30 % energy.",
+    "triggers": [
+      {
+        "event": "level:started",
+        "chance": 1,
+        "action": "restoreEnergy",
+        "params": {
+          "fraction": 0.3
+        }
+      }
+    ],
+    "synergy": "Expensive weapons."
+  },
+  {
+    "id": "vampiric_aura",
+    "name": "Vampiric Thirst",
+    "category": "sustain",
+    "rarity": "rare",
+    "description": "Each kill has a 5 % chance to heal 1 health.",
+    "triggers": [
+      {
+        "event": "enemy:killed",
+        "chance": 0.05,
+        "action": "heal",
+        "params": {
+          "amount": 1
+        }
+      }
+    ],
+    "synergy": "Rapid-fire weapons and shadow soldiers (more kills)."
+  },
+  {
+    "id": "victory_shield",
+    "name": "Victor's Aegis",
+    "category": "sustain",
+    "rarity": "common",
+    "description": "Clearing a room fully refills your shield.",
+    "triggers": [
+      {
+        "event": "room:cleared",
+        "chance": 1,
+        "action": "restoreShield",
+        "params": {
+          "fraction": 1
+        }
+      }
+    ],
+    "synergy": "Second Wind, Unbreakable."
+  },
+  {
+    "id": "steel_skin",
+    "name": "Iron Skin",
+    "category": "defense",
+    "rarity": "common",
+    "stackable": true,
+    "description": "+1 max shield.",
+    "modifiers": [
+      {
+        "stat": "shield",
+        "op": "add",
+        "value": 1
+      }
+    ],
+    "synergy": "Paladin, Ragnvald, Victor's Aegis."
+  },
+  {
+    "id": "keen_edge",
+    "name": "Razor Edge",
+    "category": "weapon",
+    "rarity": "common",
+    "stackable": true,
+    "description": "Melee weapons deal 25 % more damage.",
+    "modifiers": [
+      {
+        "stat": "meleeDamageMul",
+        "op": "mul",
+        "value": 1.25
+      }
+    ],
+    "synergy": "Swordsman, Paladin, swords and axes."
+  },
+  {
+    "id": "wide_arc",
+    "name": "Wide Swing",
+    "category": "weapon",
+    "rarity": "rare",
+    "description": "Slashes hit a wider arc and reach further (+30 %).",
+    "modifiers": [
+      {
+        "stat": "meleeReach",
+        "op": "mul",
+        "value": 1.3
+      }
+    ],
+    "synergy": "Swordsman against groups, deflecting bullets."
+  },
+  {
+    "id": "storm_mind",
+    "name": "Storm Mind",
+    "category": "weapon",
+    "rarity": "common",
+    "stackable": true,
+    "description": "Explosions and lightning (area damage) are 25 % stronger.",
+    "modifiers": [
+      {
+        "stat": "aoeDamageMul",
+        "op": "mul",
+        "value": 1.25
+      }
+    ],
+    "synergy": "Mage, exploding staffs."
+  },
+  {
+    "id": "chain_reaction",
+    "name": "Chain Reaction",
+    "category": "weapon",
+    "rarity": "epic",
+    "description": "Explosions have a 35 % larger radius.",
+    "modifiers": [
+      {
+        "stat": "aoeRadiusMul",
+        "op": "mul",
+        "value": 1.35
+      }
+    ],
+    "synergy": "Mage, exploding staffs, Storm Mind."
+  },
+  {
+    "id": "dawn_aegis",
+    "name": "Aegis of Dawn",
+    "category": "stat",
+    "rarity": "rare",
+    "description": "Holy Shield lasts 40 % longer.",
+    "modifiers": [
+      {
+        "stat": "skillDurationMul",
+        "op": "mul",
+        "value": 1.4
+      }
+    ],
+    "forCharacters": ["paladin"],
+    "stackable": false,
+    "synergy": "Holy Shield, Victor's Aegis."
+  },
+  {
+    "id": "heavens_wrath",
+    "name": "Wrath of Heaven",
+    "category": "stat",
+    "rarity": "rare",
+    "description": "Divine Smite and other skills deal 35 % more damage.",
+    "modifiers": [
+      {
+        "stat": "skillDamageMul",
+        "op": "mul",
+        "value": 1.35
+      }
+    ],
+    "forCharacters": ["paladin"],
+    "stackable": true,
+    "synergy": "Divine Smite."
+  },
+  {
+    "id": "blessed_steel",
+    "name": "Blessed Steel",
+    "category": "stat",
+    "rarity": "common",
+    "description": "Melee weapons deal 25 % more damage.",
+    "modifiers": [
+      {
+        "stat": "meleeDamageMul",
+        "op": "mul",
+        "value": 1.25
+      }
+    ],
+    "forCharacters": ["paladin"],
+    "stackable": true,
+    "synergy": "Hammer of Dawn, Razor Edge."
+  },
+  {
+    "id": "legion",
+    "name": "Legion of Shadows",
+    "category": "stat",
+    "rarity": "rare",
+    "description": "You can have 1 more shadow soldier.",
+    "modifiers": [
+      {
+        "stat": "maxMinions",
+        "op": "add",
+        "value": 1
+      }
+    ],
+    "forCharacters": ["necromancer"],
+    "stackable": true,
+    "synergy": "Arise, Grave Fury."
+  },
+  {
+    "id": "grave_fury",
+    "name": "Grave Fury",
+    "category": "stat",
+    "rarity": "common",
+    "description": "Shadow soldiers deal 40 % more damage.",
+    "modifiers": [
+      {
+        "stat": "minionDamageMul",
+        "op": "mul",
+        "value": 1.4
+      }
+    ],
+    "forCharacters": ["necromancer"],
+    "stackable": true,
+    "synergy": "Legion of Shadows."
+  },
+  {
+    "id": "soul_feast",
+    "name": "Soul Feast",
+    "category": "stat",
+    "rarity": "common",
+    "description": "Each kill restores 2 more mana.",
+    "modifiers": [
+      {
+        "stat": "manaOnKill",
+        "op": "add",
+        "value": 2
+      }
+    ],
+    "forCharacters": ["necromancer"],
+    "stackable": false,
+    "synergy": "Staff of Shadows, expensive weapons."
+  },
+  {
+    "id": "deaths_embrace",
+    "name": "Death's Embrace",
+    "category": "stat",
+    "rarity": "rare",
+    "description": "The Release Souls explosion is 40 % stronger.",
+    "modifiers": [
+      {
+        "stat": "skillDamageMul",
+        "op": "mul",
+        "value": 1.4
+      }
+    ],
+    "forCharacters": ["necromancer"],
+    "stackable": true,
+    "synergy": "Release Souls."
+  },
+  {
+    "id": "storm_caller",
+    "name": "Storm Caller",
+    "category": "stat",
+    "rarity": "rare",
+    "description": "Storm and skill explosions deal 30 % more damage.",
+    "modifiers": [
+      {
+        "stat": "skillDamageMul",
+        "op": "mul",
+        "value": 1.3
+      }
+    ],
+    "forCharacters": ["mage"],
+    "stackable": true,
+    "synergy": "Storm."
+  },
+  {
+    "id": "deep_meditation",
+    "name": "Deep Meditation",
+    "category": "stat",
+    "rarity": "common",
+    "description": "Cultivation lasts 40 % longer (= more mana).",
+    "modifiers": [
+      {
+        "stat": "skillDurationMul",
+        "op": "mul",
+        "value": 1.4
+      }
+    ],
+    "forCharacters": ["mage"],
+    "stackable": false,
+    "synergy": "Cultivation."
+  },
+  {
+    "id": "arcane_flow",
+    "name": "Arcane Flow",
+    "category": "stat",
+    "rarity": "rare",
+    "description": "Staffs, wands and tomes cost another 1 mana less.",
+    "modifiers": [
+      {
+        "stat": "staffDiscount",
+        "op": "add",
+        "value": 1
+      }
+    ],
+    "forCharacters": ["mage"],
+    "stackable": false,
+    "synergy": "All staffs, wands and tomes."
+  },
+  {
+    "id": "iron_hide",
+    "name": "Iron Hide",
+    "category": "stat",
+    "rarity": "common",
+    "description": "+2 max health.",
+    "modifiers": [
+      {
+        "stat": "hp",
+        "op": "add",
+        "value": 2
+      }
+    ],
+    "forCharacters": ["viking"],
+    "stackable": true,
+    "synergy": "Berserk (more health = longer rage)."
+  },
+  {
+    "id": "bloodlust",
+    "name": "Bloodlust",
+    "category": "stat",
+    "rarity": "rare",
+    "description": "Berserk deals 2 more damage.",
+    "modifiers": [
+      {
+        "stat": "berserk",
+        "op": "add",
+        "value": 2
+      }
+    ],
+    "forCharacters": ["viking"],
+    "stackable": true,
+    "synergy": "Berserk, axes."
+  },
+  {
+    "id": "returning_edge",
+    "name": "Returning Edge",
+    "category": "stat",
+    "rarity": "common",
+    "description": "Axe Throw and War Cry deal 40 % more damage.",
+    "modifiers": [
+      {
+        "stat": "skillDamageMul",
+        "op": "mul",
+        "value": 1.4
+      }
+    ],
+    "forCharacters": ["viking"],
+    "stackable": true,
+    "synergy": "Axe Throw."
+  },
+  {
+    "id": "battle_roar",
+    "name": "Battle Roar",
+    "category": "stat",
+    "rarity": "rare",
+    "description": "Skills recharge 20 % faster.",
+    "modifiers": [
+      {
+        "stat": "skillCooldown",
+        "op": "mul",
+        "value": 0.8
+      }
+    ],
+    "forCharacters": ["viking"],
+    "stackable": false,
+    "synergy": "War Cry."
+  },
+  {
+    "id": "blade_dancer",
+    "name": "Blade Dancer",
+    "category": "stat",
+    "rarity": "common",
+    "description": "Swords deal 20 % more damage.",
+    "modifiers": [
+      {
+        "stat": "meleeDamageMul",
+        "op": "mul",
+        "value": 1.2
+      }
+    ],
+    "forCharacters": ["swordsman"],
+    "stackable": true,
+    "synergy": "Whirlwind, Lunge."
+  },
+  {
+    "id": "endless_cyclone",
+    "name": "Endless Cyclone",
+    "category": "stat",
+    "rarity": "rare",
+    "description": "Whirlwind lasts 40 % longer.",
+    "modifiers": [
+      {
+        "stat": "skillDurationMul",
+        "op": "mul",
+        "value": 1.4
+      }
+    ],
+    "forCharacters": ["swordsman"],
+    "stackable": false,
+    "synergy": "Whirlwind."
+  },
+  {
+    "id": "phantom_step",
+    "name": "Phantom Step",
+    "category": "stat",
+    "rarity": "rare",
+    "description": "Skills recharge 20 % faster.",
+    "modifiers": [
+      {
+        "stat": "skillCooldown",
+        "op": "mul",
+        "value": 0.8
+      }
+    ],
+    "forCharacters": ["swordsman"],
+    "stackable": false,
+    "synergy": "Lunge."
+  }
+]

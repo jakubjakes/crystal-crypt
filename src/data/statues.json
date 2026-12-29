@@ -1,0 +1,56 @@
+{
+  "basePrice": 15,
+  "pricePerLevel": 5,
+  "statues": [
+    {
+      "id": "statue_flame",
+      "name": "Statue of Flame",
+      "description": "Using a skill fires 8 homing fire bolts.",
+      "effect": "homing_volley",
+      "cooldown": 6,
+      "color": "#ff7a2b",
+      "params": {
+        "count": 8,
+        "damage": 3,
+        "speed": 9
+      }
+    },
+    {
+      "id": "statue_spring",
+      "name": "Statue of the Spring",
+      "description": "Using a skill creates a ring for 3 s that gives +10 energy and +1 shield per second.",
+      "effect": "regen_zone",
+      "cooldown": 12,
+      "color": "#3e8ef7",
+      "params": {
+        "duration": 3,
+        "radiusTiles": 2,
+        "energyPerSecond": 10,
+        "shieldPerSecond": 1
+      }
+    },
+    {
+      "id": "statue_aegis",
+      "name": "Statue of the Aegis",
+      "description": "Using a skill gives you a bubble that absorbs one hit.",
+      "effect": "bubble",
+      "cooldown": 8,
+      "color": "#b8bcc8",
+      "params": {}
+    },
+    {
+      "id": "statue_sentinel",
+      "name": "Statue of the Sentinel",
+      "description": "Using a skill summons a helper turret for 12 s.",
+      "effect": "summon_turret",
+      "cooldown": 12,
+      "color": "#5fd068",
+      "params": {
+        "lifetime": 12,
+        "damage": 3,
+        "fireRate": 3,
+        "rangeTiles": 8
+      }
+    }
+  ]
+}

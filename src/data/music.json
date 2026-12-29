@@ -1,0 +1,93 @@
+{
+  "tracks": [
+    {
+      "id": "menu",
+      "file": "music/menu_techno.ogg",
+      "volume": 0.6,
+      "credit": {
+        "title": "Fast fun action techno loop 1",
+        "author": "annandistance",
+        "url": "https://opengameart.org/content/fast-fun-action-techno-loop-1",
+        "license": "CC0"
+      }
+    },
+    {
+      "id": "level_robotic",
+      "file": "music/level_robotic_city.ogg",
+      "volume": 0.55,
+      "credit": {
+        "title": "Robotic City",
+        "author": "section31",
+        "url": "https://opengameart.org/content/robotic-city",
+        "license": "CC0"
+      }
+    },
+    {
+      "id": "level_trouble",
+      "file": "music/level_unexpected_trouble.ogg",
+      "volume": 0.55,
+      "credit": {
+        "title": "Unexpected Trouble",
+        "author": "section31",
+        "url": "https://opengameart.org/content/unexpected-trouble",
+        "license": "CC0"
+      }
+    },
+    {
+      "id": "level_spooky",
+      "file": "music/level_spooky.ogg",
+      "volume": 0.55,
+      "credit": {
+        "title": "Spooky Dungeon",
+        "author": "Memoraphile @ You're Perfect Studio",
+        "url": "https://opengameart.org/content/spooky-dungeon",
+        "license": "CC0"
+      }
+    },
+    {
+      "id": "level_tunnel",
+      "file": "music/level_tunnel.ogg",
+      "volume": 0.6,
+      "credit": {
+        "title": "Tunnel Music",
+        "author": "Écrivain",
+        "url": "https://opengameart.org/content/tunnel-music",
+        "license": "CC0"
+      }
+    },
+    {
+      "id": "boss",
+      "file": "music/boss_final_stand.ogg",
+      "volume": 0.55,
+      "credit": {
+        "title": "Final Stand (phase 1)",
+        "author": "Centurion_of_War",
+        "url": "https://opengameart.org/content/final-stand-0",
+        "license": "CC0"
+      }
+    },
+    {
+      "id": "boss_enraged",
+      "file": "music/boss_final_stand_drums.ogg",
+      "volume": 0.55,
+      "credit": {
+        "title": "Final Stand (phase 2, heavy drums)",
+        "author": "Centurion_of_War",
+        "url": "https://opengameart.org/content/final-stand-0",
+        "license": "CC0"
+      }
+    }
+  ],
+  "menu": "menu",
+  "levels": [
+    "level_robotic",
+    "level_trouble",
+    "level_tunnel",
+    "level_robotic",
+    "level_trouble",
+    "level_spooky"
+  ],
+  "boss": "boss",
+  "bossEnraged": "boss_enraged",
+  "fadeMs": 700
+}

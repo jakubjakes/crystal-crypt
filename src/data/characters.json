@@ -1,0 +1,541 @@
+[
+  {
+    "id": "paladin",
+    "name": "Sister Maren",
+    "description": "Paladin: a battle nun with a holy hammer. Tough, and deadly at close range.",
+    "stats": {
+      "hp": 7,
+      "shield": 5,
+      "energy": 160,
+      "crit": 5,
+      "speed": 6.4,
+      "meleeDamage": 5
+    },
+    "startWeapon": "holy_hammer",
+    "skill": {
+      "id": "holy_shield",
+      "name": "Holy Shield",
+      "description": "A golden barrier: nothing can hurt her for 2.5 s and enemy bullets shatter against it.",
+      "kind": "duration",
+      "cooldown": 9,
+      "duration": 2.5
+    },
+    "skill2": {
+      "id": "divine_smite",
+      "name": "Divine Smite",
+      "description": "Slams the hammer into the ground: a golden shockwave damages and stuns everything around her and destroys bullets.",
+      "kind": "instant",
+      "cooldown": 6,
+      "damage": 10,
+      "stunSeconds": 0.6,
+      "radiusTiles": 3.5
+    },
+    "passive": {
+      "id": "unbreakable",
+      "name": "Unshaken Faith",
+      "description": "A hit that breaks her shield no longer takes health.",
+      "modifiers": [
+        {
+          "stat": "steadyShield",
+          "op": "add",
+          "value": 1
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "id": "hp",
+        "name": "+1 health",
+        "cost": 500,
+        "modifiers": [
+          {
+            "stat": "hp",
+            "op": "add",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "id": "shield",
+        "name": "+1 shield",
+        "cost": 1000,
+        "modifiers": [
+          {
+            "stat": "shield",
+            "op": "add",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "id": "energy",
+        "name": "+20 mana",
+        "cost": 1500,
+        "modifiers": [
+          {
+            "stat": "energy",
+            "op": "add",
+            "value": 20
+          }
+        ]
+      },
+      {
+        "id": "cooldown",
+        "name": "−15 % skill cooldowns",
+        "cost": 2000,
+        "modifiers": [
+          {
+            "stat": "skillCooldown",
+            "op": "mul",
+            "value": 0.85
+          }
+        ]
+      },
+      {
+        "id": "skill",
+        "name": "Longer Holy Shield",
+        "description": "Holy Shield lasts 3.5 s.",
+        "cost": 2500,
+        "modifiers": [],
+        "skillPatch": {
+          "duration": 3.5
+        }
+      }
+    ],
+    "placeholderColor": "#e8c45a"
+  },
+  {
+    "id": "necromancer",
+    "name": "Kael, Lord of Shadows",
+    "description": "Necromancer: raises defeated enemies as shadow soldiers that fight for him.",
+    "stats": {
+      "hp": 5,
+      "shield": 4,
+      "energy": 200,
+      "crit": 5,
+      "speed": 6.4,
+      "meleeDamage": 2
+    },
+    "startWeapon": "shadow_staff",
+    "skill": {
+      "id": "raise_dead",
+      "name": "Arise",
+      "description": "Turns recently fallen enemies into shadow soldiers (up to 3 at first).",
+      "kind": "instant",
+      "cooldown": 5,
+      "count": 3
+    },
+    "skill2": {
+      "id": "release_souls",
+      "name": "Release Souls",
+      "description": "All soldiers burst in an explosion that damages enemies around them.",
+      "kind": "instant",
+      "cooldown": 8,
+      "damage": 8,
+      "radiusTiles": 2.2
+    },
+    "passive": {
+      "id": "soul_harvest",
+      "name": "Soul Harvest",
+      "description": "Commands up to 3 shadow soldiers and every kill restores 2 mana.",
+      "modifiers": [
+        {
+          "stat": "manaOnKill",
+          "op": "add",
+          "value": 2
+        },
+        {
+          "stat": "maxMinions",
+          "op": "add",
+          "value": 3
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "id": "hp",
+        "name": "+1 health",
+        "cost": 500,
+        "modifiers": [
+          {
+            "stat": "hp",
+            "op": "add",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "id": "shield",
+        "name": "+1 shield",
+        "cost": 1000,
+        "modifiers": [
+          {
+            "stat": "shield",
+            "op": "add",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "id": "energy",
+        "name": "+20 mana",
+        "cost": 1500,
+        "modifiers": [
+          {
+            "stat": "energy",
+            "op": "add",
+            "value": 20
+          }
+        ]
+      },
+      {
+        "id": "cooldown",
+        "name": "−15 % skill cooldowns",
+        "cost": 2000,
+        "modifiers": [
+          {
+            "stat": "skillCooldown",
+            "op": "mul",
+            "value": 0.85
+          }
+        ]
+      },
+      {
+        "id": "army",
+        "name": "Bigger Army",
+        "description": "Can have 1 more shadow soldier.",
+        "cost": 2500,
+        "modifiers": [
+          {
+            "stat": "maxMinions",
+            "op": "add",
+            "value": 1
+          }
+        ]
+      }
+    ],
+    "placeholderColor": "#3a2a5a"
+  },
+  {
+    "id": "mage",
+    "name": "Mage",
+    "description": "Area-damage spells: clears rooms with ease, but is weaker against single targets.",
+    "stats": {
+      "hp": 4,
+      "shield": 5,
+      "energy": 240,
+      "crit": 5,
+      "speed": 6.3,
+      "meleeDamage": 2
+    },
+    "startWeapon": "apprentice_staff",
+    "skill": {
+      "id": "storm",
+      "name": "Storm",
+      "description": "Chain lightning jumps between up to 6 enemies (6 damage) and stuns them for 1 s. Bosses only half as long.",
+      "kind": "instant",
+      "cooldown": 6,
+      "chainTargets": 6,
+      "chainDamage": 6,
+      "chainRangeTiles": 4,
+      "stunSeconds": 1
+    },
+    "skill2": {
+      "id": "cultivation",
+      "name": "Cultivation",
+      "description": "Stops and meditates for 2.5 s: can't move or attack, but quickly restores mana and shield.",
+      "kind": "duration",
+      "cooldown": 14,
+      "duration": 2.5,
+      "manaPerSecond": 45
+    },
+    "passive": {
+      "id": "staff_master",
+      "name": "Staff Master",
+      "description": "Staffs, wands and tomes cost 1 less mana.",
+      "modifiers": [
+        {
+          "stat": "staffDiscount",
+          "op": "add",
+          "value": 1
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "id": "hp",
+        "name": "+1 health",
+        "cost": 500,
+        "modifiers": [
+          {
+            "stat": "hp",
+            "op": "add",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "id": "shield",
+        "name": "+1 shield",
+        "cost": 1000,
+        "modifiers": [
+          {
+            "stat": "shield",
+            "op": "add",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "id": "energy",
+        "name": "+20 mana",
+        "cost": 1500,
+        "modifiers": [
+          {
+            "stat": "energy",
+            "op": "add",
+            "value": 20
+          }
+        ]
+      },
+      {
+        "id": "cooldown",
+        "name": "−15 % skill cooldowns",
+        "cost": 2000,
+        "modifiers": [
+          {
+            "stat": "skillCooldown",
+            "op": "mul",
+            "value": 0.85
+          }
+        ]
+      },
+      {
+        "id": "skill",
+        "name": "Greater Storm",
+        "description": "Storm hits up to 9 enemies.",
+        "cost": 2500,
+        "modifiers": [],
+        "skillPatch": {
+          "chainTargets": 9
+        }
+      }
+    ],
+    "placeholderColor": "#6b6bd6"
+  },
+  {
+    "id": "viking",
+    "name": "Ragnvald the Iron",
+    "description": "Viking and tank: lots of health and a heavy axe. The more wounded he is, the harder he rages.",
+    "stats": {
+      "hp": 9,
+      "shield": 6,
+      "energy": 140,
+      "crit": 5,
+      "speed": 5.9,
+      "meleeDamage": 6
+    },
+    "startWeapon": "bearded_axe",
+    "skill": {
+      "id": "war_cry",
+      "name": "War Cry",
+      "description": "Knocks back and stuns nearby enemies and fully refills his shield.",
+      "kind": "instant",
+      "cooldown": 10,
+      "radiusTiles": 3,
+      "stunSeconds": 1.2
+    },
+    "skill2": {
+      "id": "axe_throw",
+      "name": "Axe Throw",
+      "description": "Throws an axe that flies through every enemy and comes back.",
+      "kind": "instant",
+      "cooldown": 4,
+      "damage": 7,
+      "rangeTiles": 6
+    },
+    "passive": {
+      "id": "berserk",
+      "name": "Berserk",
+      "description": "Below half health he deals 2 more damage.",
+      "modifiers": [
+        {
+          "stat": "berserk",
+          "op": "add",
+          "value": 2
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "id": "hp",
+        "name": "+1 health",
+        "cost": 500,
+        "modifiers": [
+          {
+            "stat": "hp",
+            "op": "add",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "id": "shield",
+        "name": "+1 shield",
+        "cost": 1000,
+        "modifiers": [
+          {
+            "stat": "shield",
+            "op": "add",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "id": "energy",
+        "name": "+20 mana",
+        "cost": 1500,
+        "modifiers": [
+          {
+            "stat": "energy",
+            "op": "add",
+            "value": 20
+          }
+        ]
+      },
+      {
+        "id": "cooldown",
+        "name": "−15 % skill cooldowns",
+        "cost": 2000,
+        "modifiers": [
+          {
+            "stat": "skillCooldown",
+            "op": "mul",
+            "value": 0.85
+          }
+        ]
+      },
+      {
+        "id": "skill",
+        "name": "Mighty War Cry",
+        "description": "War Cry has a larger range (4 tiles).",
+        "cost": 2500,
+        "modifiers": [],
+        "skillPatch": {
+          "radiusTiles": 4
+        }
+      }
+    ],
+    "placeholderColor": "#8a5a2b"
+  },
+  {
+    "id": "swordsman",
+    "name": "Akio the Ronin",
+    "description": "A fast samurai without a master. His slashes send enemy bullets back.",
+    "stats": {
+      "hp": 6,
+      "shield": 4,
+      "energy": 150,
+      "crit": 10,
+      "speed": 7.0,
+      "meleeDamage": 5
+    },
+    "startWeapon": "rusty_sword",
+    "skill": {
+      "id": "whirlwind",
+      "name": "Whirlwind",
+      "description": "Spins with his sword for 1.2 s: damages everything around him and destroys enemy bullets in range.",
+      "kind": "duration",
+      "cooldown": 7,
+      "duration": 1.2,
+      "whirlRadiusTiles": 2.2,
+      "whirlDamage": 4,
+      "whirlInterval": 0.2
+    },
+    "skill2": {
+      "id": "lunge",
+      "name": "Lunge",
+      "description": "A lightning-fast 4-tile lunge (invulnerable) ending with a slash all around.",
+      "kind": "duration",
+      "cooldown": 4,
+      "duration": 0.25,
+      "dashTiles": 4,
+      "dashTime": 0.2,
+      "damage": 5,
+      "radiusTiles": 1.8
+    },
+    "passive": {
+      "id": "deflector",
+      "name": "Deflector",
+      "description": "Slashes don't destroy enemy bullets – they send them back at enemies.",
+      "modifiers": [
+        {
+          "stat": "meleeReflect",
+          "op": "add",
+          "value": 1
+        }
+      ]
+    },
+    "upgrades": [
+      {
+        "id": "hp",
+        "name": "+1 health",
+        "cost": 500,
+        "modifiers": [
+          {
+            "stat": "hp",
+            "op": "add",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "id": "shield",
+        "name": "+1 shield",
+        "cost": 1000,
+        "modifiers": [
+          {
+            "stat": "shield",
+            "op": "add",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "id": "energy",
+        "name": "+20 mana",
+        "cost": 1500,
+        "modifiers": [
+          {
+            "stat": "energy",
+            "op": "add",
+            "value": 20
+          }
+        ]
+      },
+      {
+        "id": "cooldown",
+        "name": "−15 % skill cooldowns",
+        "cost": 2000,
+        "modifiers": [
+          {
+            "stat": "skillCooldown",
+            "op": "mul",
+            "value": 0.85
+          }
+        ]
+      },
+      {
+        "id": "skill",
+        "name": "Longer Whirlwind",
+        "description": "Whirlwind lasts 1.8 s.",
+        "cost": 2500,
+        "modifiers": [],
+        "skillPatch": {
+          "duration": 1.8
+        }
+      }
+    ],
+    "placeholderColor": "#c94f4f"
+  }
+]

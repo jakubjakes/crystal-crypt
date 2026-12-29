@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Crystal Crypt",
+    "floor": "#24222f",
+    "floorAlt": "#2a2838",
+    "wall": "#5b5674",
+    "wallTop": "#6f6a8c"
+  },
+  {
+    "id": 2,
+    "name": "Overgrown Ruins",
+    "floor": "#333a2e",
+    "floorAlt": "#262c22",
+    "wall": "#5f5e4c",
+    "wallTop": "#77755d"
+  },
+  {
+    "id": 3,
+    "name": "Blood Crypt",
+    "floor": "#212b3f",
+    "floorAlt": "#171e2d",
+    "wall": "#34506e",
+    "wallTop": "#44658a"
+  }
+]

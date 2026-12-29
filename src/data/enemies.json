@@ -1,0 +1,365 @@
+[
+  {
+    "id": "dust_crawler",
+    "name": "Dust Crawler",
+    "hp": 8,
+    "contactDamage": 2,
+    "speed": 3.0,
+    "behavior": "chaser",
+    "elite": {
+      "hpMultiplier": 3,
+      "damageBonus": 1,
+      "extraDrops": 3
+    },
+    "points": 1,
+    "drops": {
+      "coins": [1, 3],
+      "energyOrbChance": 0.25
+    },
+    "biomes": ["crypt"],
+    "placeholderColor": "#c0563b"
+  },
+  {
+    "id": "bog_archer",
+    "name": "Bog Archer",
+    "hp": 8,
+    "contactDamage": 1,
+    "speed": 2.6,
+    "behavior": "ranged_kiter",
+    "preferredRange": [4, 7],
+    "attacks": [
+      {
+        "pattern": "fan",
+        "count": 3,
+        "spreadDeg": 30,
+        "bulletSpeed": 5,
+        "damage": 2,
+        "telegraph": 0.4,
+        "cooldown": 1.8
+      }
+    ],
+    "elite": {
+      "hpMultiplier": 3,
+      "damageBonus": 1,
+      "extraDrops": 3
+    },
+    "points": 1,
+    "drops": {
+      "coins": [1, 3],
+      "energyOrbChance": 0.25
+    },
+    "biomes": ["swamp"],
+    "placeholderColor": "#5f8f3e"
+  },
+  {
+    "id": "ember_imp",
+    "name": "Ember Imp",
+    "hp": 5,
+    "contactDamage": 0,
+    "speed": 4.4,
+    "behavior": "kamikaze",
+    "explode": {
+      "radiusTiles": 2,
+      "damage": 3,
+      "fuse": 0.6,
+      "triggerTiles": 1.6
+    },
+    "elite": {
+      "hpMultiplier": 3,
+      "damageBonus": 1,
+      "extraDrops": 2
+    },
+    "points": 1,
+    "drops": {
+      "coins": [1, 2],
+      "energyOrbChance": 0.25
+    },
+    "biomes": ["crypt"],
+    "placeholderColor": "#ff8a2b"
+  },
+  {
+    "id": "bone_totem",
+    "name": "Bone Totem",
+    "hp": 16,
+    "contactDamage": 1,
+    "speed": 0,
+    "behavior": "spawner",
+    "summon": {
+      "enemyId": "crypt_mite",
+      "count": 2,
+      "interval": 5,
+      "maxAlive": 4
+    },
+    "elite": {
+      "hpMultiplier": 3,
+      "damageBonus": 1,
+      "extraDrops": 3
+    },
+    "points": 2,
+    "drops": {
+      "coins": [2, 4],
+      "energyOrbChance": 0.4
+    },
+    "biomes": ["crypt"],
+    "placeholderColor": "#d8cfb0"
+  },
+  {
+    "id": "crypt_mite",
+    "name": "Crypt Mite",
+    "hp": 3,
+    "contactDamage": 1,
+    "speed": 3.6,
+    "behavior": "chaser",
+    "elite": {
+      "hpMultiplier": 3,
+      "damageBonus": 1,
+      "extraDrops": 1
+    },
+    "points": 1,
+    "summonOnly": true,
+    "drops": {
+      "coins": [0, 1],
+      "energyOrbChance": 0.1
+    },
+    "biomes": ["crypt"],
+    "placeholderColor": "#9a8c6e"
+  },
+  {
+    "id": "crystal_turret",
+    "name": "Crystal Turret",
+    "hp": 18,
+    "contactDamage": 1,
+    "speed": 0,
+    "behavior": "turret",
+    "attacks": [
+      {
+        "pattern": "ring",
+        "count": 10,
+        "bulletSpeed": 3.5,
+        "damage": 1,
+        "telegraph": 0.5,
+        "cooldown": 1.6
+      },
+      {
+        "pattern": "spiral",
+        "count": 3,
+        "rotationDeg": 14,
+        "volleys": 8,
+        "interval": 0.14,
+        "bulletSpeed": 4,
+        "damage": 1,
+        "telegraph": 0.5,
+        "cooldown": 2.0
+      },
+      {
+        "pattern": "split",
+        "count": 1,
+        "bulletSpeed": 3,
+        "damage": 2,
+        "telegraph": 0.6,
+        "cooldown": 2.2,
+        "split": {
+          "after": 0.9,
+          "count": 8,
+          "speed": 4
+        },
+        "sprite": "bullet_enemy_big"
+      }
+    ],
+    "elite": {
+      "hpMultiplier": 3,
+      "damageBonus": 1,
+      "extraDrops": 3
+    },
+    "points": 2,
+    "drops": {
+      "coins": [2, 4],
+      "energyOrbChance": 0.4
+    },
+    "biomes": ["crypt"],
+    "placeholderColor": "#7fd6ff"
+  },
+  {
+    "id": "rust_gunner",
+    "name": "Skull Cultist",
+    "hp": 10,
+    "contactDamage": 1,
+    "speed": 2.4,
+    "behavior": "ranged_kiter",
+    "preferredRange": [5, 8],
+    "attacks": [
+      {
+        "pattern": "burst",
+        "count": 3,
+        "interval": 0.12,
+        "bulletSpeed": 6,
+        "damage": 1,
+        "telegraph": 0.5,
+        "cooldown": 2.0,
+        "lead": true,
+        "sprite": "bullet_enemy"
+      }
+    ],
+    "elite": {
+      "hpMultiplier": 3,
+      "damageBonus": 1,
+      "extraDrops": 3
+    },
+    "points": 1,
+    "minWorld": 2,
+    "drops": {
+      "coins": [1, 3],
+      "energyOrbChance": 0.25
+    },
+    "biomes": ["factory"],
+    "placeholderColor": "#b0703c"
+  },
+  {
+    "id": "mimic",
+    "name": "Mimic",
+    "hp": 45,
+    "contactDamage": 2,
+    "speed": 4.2,
+    "behavior": "chaser",
+    "elite": {
+      "hpMultiplier": 2,
+      "damageBonus": 1,
+      "extraDrops": 3
+    },
+    "points": 4,
+    "drops": {
+      "coins": [6, 10],
+      "energyOrbChance": 1
+    },
+    "biomes": ["crypt"],
+    "placeholderColor": "#a5673a"
+  },
+  {
+    "id": "flying_skull",
+    "name": "Flying Skull",
+    "hp": 5,
+    "contactDamage": 1,
+    "speed": 4.4,
+    "behavior": "chaser",
+    "elite": {
+      "hpMultiplier": 3,
+      "damageBonus": 1,
+      "extraDrops": 3
+    },
+    "points": 1,
+    "minWorld": 1,
+    "drops": {
+      "coins": [1, 3],
+      "energyOrbChance": 0.3
+    },
+    "biomes": ["crypt"],
+    "placeholderColor": "#a78bff"
+  },
+  {
+    "id": "red_ghost",
+    "name": "Crimson Ghost",
+    "hp": 10,
+    "contactDamage": 2,
+    "speed": 2.5,
+    "behavior": "chaser",
+    "phasing": true,
+    "elite": {
+      "hpMultiplier": 3,
+      "damageBonus": 1,
+      "extraDrops": 3
+    },
+    "points": 2,
+    "minWorld": 1,
+    "drops": {
+      "coins": [1, 3],
+      "energyOrbChance": 0.3
+    },
+    "biomes": ["crypt"],
+    "placeholderColor": "#a02a36"
+  },
+  {
+    "id": "assassin",
+    "name": "Hooded Assassin",
+    "hp": 12,
+    "contactDamage": 3,
+    "speed": 3.8,
+    "behavior": "chaser",
+    "affixes": ["teleporting"],
+    "elite": {
+      "hpMultiplier": 3,
+      "damageBonus": 1,
+      "extraDrops": 3
+    },
+    "points": 2,
+    "minWorld": 2,
+    "drops": {
+      "coins": [1, 3],
+      "energyOrbChance": 0.3
+    },
+    "biomes": ["crypt"],
+    "placeholderColor": "#3a4a48"
+  },
+  {
+    "id": "wraith",
+    "name": "Pale Wraith",
+    "hp": 20,
+    "contactDamage": 2,
+    "speed": 2.2,
+    "behavior": "ranged_kiter",
+    "preferredRange": [4, 7],
+    "attacks": [
+      {
+        "pattern": "ring",
+        "count": 9,
+        "bulletSpeed": 3.8,
+        "damage": 1,
+        "telegraph": 0.6,
+        "cooldown": 2.4
+      },
+      {
+        "pattern": "fan",
+        "count": 5,
+        "spreadDeg": 50,
+        "bulletSpeed": 5,
+        "damage": 2,
+        "telegraph": 0.5,
+        "cooldown": 2.2
+      }
+    ],
+    "elite": {
+      "hpMultiplier": 3,
+      "damageBonus": 1,
+      "extraDrops": 3
+    },
+    "points": 3,
+    "minWorld": 2,
+    "drops": {
+      "coins": [1, 3],
+      "energyOrbChance": 0.3
+    },
+    "biomes": ["crypt"],
+    "placeholderColor": "#c4d0de"
+  },
+  {
+    "id": "fallen_crusader",
+    "name": "Fallen Crusader",
+    "hp": 26,
+    "contactDamage": 3,
+    "speed": 2.1,
+    "behavior": "chaser",
+    "frontShield": true,
+    "elite": {
+      "hpMultiplier": 3,
+      "damageBonus": 1,
+      "extraDrops": 3
+    },
+    "points": 3,
+    "minWorld": 2,
+    "drops": {
+      "coins": [1, 3],
+      "energyOrbChance": 0.3
+    },
+    "biomes": ["crypt"],
+    "placeholderColor": "#cfc8bc"
+  }
+]
